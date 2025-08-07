@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/mainbg" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/blackThemeTrans"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/size_10dp"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="@dimen/size_20dp">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/logoImageView"
+                    android:layout_width="75dp"
+                    android:layout_height="@dimen/size_25dp"
+                    android:layout_marginLeft="@dimen/size_5dp"
+                    app:srcCompat="@drawable/ic_tiqtoqwhite" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center|right"
+                    android:orientation="horizontal" />
+
+                <LinearLayout
+                    android:id="@+id/skip_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center|right"
+                    android:layout_marginRight="@dimen/size_5dp"
+                    android:orientation="horizontal">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto"
+                        android:gravity="center|left"
+                        android:text="Skip   "
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="@dimen/size_20dp"
+                        android:layout_height="@dimen/size_20dp"
+                        android:background="@drawable/circle_white"
+                        app:srcCompat="@drawable/ic_chevron_right" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:paddingBottom="@dimen/size_50dp">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="@dimen/size_5dp"
+                        android:fontFamily="@font/roboto"
+                        android:gravity="center"
+                        android:paddingTop="@dimen/size_10dp"
+                        android:paddingBottom="@dimen/size_10dp"
+                        android:text="Join millions of users"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/white"
+                        android:textSize="@dimen/font_size18"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:weightSum="1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <LinearLayout
+                            android:layout_weight="0.1"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent">
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:layout_weight="0.8"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent">
+                            <LinearLayout
+                                android:id="@+id/registrationLinearLayout"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/size_30dp"
+                                android:background="@drawable/bg_white"
+                                android:gravity="center|left"
+                                android:orientation="horizontal"
+                                android:paddingRight="@dimen/size_30dp">
+
+                                <androidx.appcompat.widget.AppCompatImageView
+                                    android:layout_width="@dimen/size_50dp"
+                                    android:layout_height="@dimen/size_50dp"
+                                    android:layout_marginTop="@dimen/size_2dp"
+                                    android:background="@drawable/ic_mobile" />
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="@dimen/size_10dp"
+                                    android:fontFamily="@font/roboto"
+                                    android:textSize="@dimen/font_size15"
+                                    android:gravity="center"
+                                    android:paddingTop="@dimen/size_10dp"
+                                    android:paddingBottom="@dimen/size_10dp"
+                                    android:text="Use phone number"
+                                    android:textColor="@color/black"
+                                    android:textStyle="normal" />
+
+                            </LinearLayout>
+
+<!--                            <LinearLayout-->
+<!--                                android:id="@+id/fbLinearLayout"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginTop="@dimen/size_20dp"-->
+<!--                                android:background="@drawable/bg_white"-->
+<!--                                android:gravity="center|left"-->
+<!--                                android:orientation="horizontal"-->
+<!--                                android:paddingRight="@dimen/size_30dp">-->
+
+<!--                                <androidx.appcompat.widget.AppCompatImageView-->
+<!--                                    android:layout_width="@dimen/size_50dp"-->
+<!--                                    android:layout_height="@dimen/size_50dp"-->
+<!--                                    android:layout_marginTop="@dimen/size_2dp"-->
+<!--                                    android:background="@drawable/fb" />-->
+
+<!--                                <androidx.appcompat.widget.AppCompatTextView-->
+<!--                                    android:layout_width="wrap_content"-->
+<!--                                    android:layout_height="wrap_content"-->
+<!--                                    android:layout_marginLeft="@dimen/size_10dp"-->
+<!--                                    android:fontFamily="@font/roboto"-->
+<!--                                    android:gravity="center"-->
+<!--                                    android:text="Continue with Facebook"-->
+<!--                                    android:textColor="@color/black"-->
+
+<!--                                    android:textSize="@dimen/font_size15"-->
+<!--                                    android:textStyle="normal" />-->
+
+<!--                            </LinearLayout>-->
+
+                            <LinearLayout
+                                android:id="@+id/googleLinearLayout"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/size_20dp"
+                                android:background="@drawable/bg_white"
+                                android:gravity="center|left"
+                                android:orientation="horizontal"
+                                android:paddingRight="@dimen/size_30dp">
+
+                                <androidx.appcompat.widget.AppCompatImageView
+                                    android:layout_width="@dimen/size_50dp"
+                                    android:layout_height="@dimen/size_50dp"
+                                    android:layout_marginTop="@dimen/size_2dp"
+                                    android:background="@drawable/icn_gplus" />
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="@dimen/size_10dp"
+                                    android:fontFamily="@font/roboto"
+                                    android:gravity="center"
+                                    android:paddingTop="@dimen/size_10dp"
+                                    android:paddingBottom="@dimen/size_10dp"
+                                    android:text="Continue with Google"
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/font_size15"
+                                    android:textStyle="normal" />
+
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_weight="0.1"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent">
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+
+
+
+                </LinearLayout>
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/signupLinearLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="@dimen/size_5dp">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/roboto_light"
+                    android:gravity="center"
+                    android:paddingLeft="@dimen/size_2dp"
+                    android:paddingTop="@dimen/size_10dp"
+                    android:paddingBottom="@dimen/size_10dp"
+                    android:text="Already have an account? "
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/white"
+                    android:textSize="@dimen/font_size13" />
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/login"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="@dimen/size_5dp"
+                    android:fontFamily="@font/roboto"
+                    android:gravity="center"
+                    android:paddingTop="@dimen/size_10dp"
+                    android:paddingBottom="@dimen/size_10dp"
+                    android:text="Login"
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/white"
+                    android:textSize="@dimen/font_size13"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+    </RelativeLayout>
+</layout>

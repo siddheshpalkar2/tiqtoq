@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/black"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="@dimen/size_8dp">
+
+                <ImageView
+                    android:id="@+id/backImageView"
+                    android:layout_width="@dimen/size_40dp"
+                    android:layout_height="@dimen/size_40dp"
+                    android:visibility="invisible"
+                    android:layout_alignParentLeft="true"
+                    android:layout_margin="@dimen/size_5dp"
+                    android:background="@drawable/ic_chevron_left"
+                    android:padding="@dimen/size_3dp"
+                    app:tint="@color/white" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/roboto"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:text="Select Category"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/font_size14" />
+
+                <LinearLayout
+                    android:id="@+id/skipLinearLayout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center|right"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto"
+                        android:gravity="center|left"
+                        android:padding="@dimen/size_6dp"
+                        android:text="Skip"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/font_size14" />
+
+                    <ImageView
+                        android:layout_width="@dimen/size_25dp"
+                        android:layout_height="@dimen/size_25dp"
+                        android:layout_margin="@dimen/size_5dp"
+                        android:background="@drawable/circle_white"
+                        android:padding="@dimen/size_3dp"
+                        app:srcCompat="@drawable/ic_chevron_right" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/select_all"
+                android:text="Select all"
+                android:layout_marginLeft="@dimen/size_40dp"
+                android:padding="@dimen/size_6dp"
+                android:layout_marginBottom="@dimen/size_10dp"
+                android:textColor="@color/white"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/roboto_light"
+                android:textSize="@dimen/font_size12"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/size_5dp"
+                android:layout_marginBottom="@dimen/size_80dp"
+                android:gravity="center">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/categoryRecyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/doneLinearLayout"
+            android:layout_width="220dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/size_50dp"
+            android:layout_marginBottom="@dimen/size_30dp"
+            android:background="@drawable/button_background"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/roboto"
+                android:gravity="center"
+                android:paddingLeft="@dimen/size_60dp"
+                android:paddingTop="@dimen/size_10dp"
+                android:paddingRight="@dimen/size_60dp"
+                android:paddingBottom="@dimen/size_10dp"
+                android:text="DONE"
+                android:textColor="@color/white"
+                android:textSize="@dimen/font_size16"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+</layout>

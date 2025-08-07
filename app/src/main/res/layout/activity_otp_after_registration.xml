@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/grayotp"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/size_14dp"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/backImageView"
+                android:layout_width="@dimen/size_40dp"
+                android:layout_height="@dimen/size_40dp"
+                android:layout_alignParentLeft="true"
+                android:layout_marginLeft="@dimen/size_20dp"
+                android:background="@drawable/ic_chevron_left"
+                android:padding="@dimen/size_3dp"
+                app:tint="@color/white" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:layout_marginTop="@dimen/size_10dp"
+                android:fontFamily="@font/roboto"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:text="Create Account"
+                android:textColor="@color/white"
+                android:textSize="@dimen/font_size14" />
+
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:id="@+id/topRelativeLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/size_60dp">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/iconImageView"
+                    android:layout_width="@dimen/size_40dp"
+                    android:layout_height="@dimen/size_40dp"
+                    android:layout_centerHorizontal="true"
+                    app:srcCompat="@drawable/ic_check_box_24px" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/iconImageView"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/size_20dp">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerHorizontal="true"
+                        android:layout_margin="@dimen/size_10dp"
+                        android:fontFamily="@font/roboto_light"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:text="Enter OTP"
+                        android:textColor="@color/white"
+                        android:textSize="22sp"
+                        android:textStyle="normal" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginTop="@dimen/size_10dp"
+                        android:fontFamily="@font/roboto_light"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:text="We have sent you an OTP to given mobile"
+                        android:textColor="@color/grayColor"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="normal" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginTop="@dimen/size_4dp"
+                        android:fontFamily="@font/roboto_light"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:text="number, enter the OTP below."
+                        android:textColor="@color/grayColor"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="normal" />
+
+                </LinearLayout>
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/topRelativeLayout"
+                android:layout_marginTop="@dimen/size_20dp">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/oneTextInputLayout"
+                            android:layout_width="@dimen/size_60dp"
+                            android:layout_height="@dimen/size_60dp"
+                            android:layout_marginRight="@dimen/size_15dp"
+                            android:background="@drawable/ed_rounded"
+                            android:gravity="center"
+                            android:padding="@dimen/size_1dp">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/oneEditText"
+                                android:layout_width="@dimen/size_35dp"
+                                android:layout_height="@dimen/size_35dp"
+                                android:layout_marginBottom="@dimen/size_20dp"
+                                android:background="@drawable/line_spinner"
+                                android:fontFamily="@font/roboto"
+                                android:gravity="center"
+                                android:imeOptions="actionNext"
+                                android:inputType="number"
+                                android:maxLength="1"
+                                android:text=""
+                                android:textColor="@color/purple"
+                                android:textSize="@dimen/font_size14" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/twoTextInputLayout"
+                            android:layout_width="@dimen/size_60dp"
+                            android:layout_height="@dimen/size_60dp"
+                            android:layout_marginRight="@dimen/size_15dp"
+                            android:background="@drawable/ed_rounded"
+                            android:gravity="center"
+                            android:padding="@dimen/size_1dp">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/twoEditText"
+                                android:layout_width="@dimen/size_35dp"
+                                android:layout_height="@dimen/size_35dp"
+                                android:layout_marginBottom="@dimen/size_20dp"
+                                android:background="@drawable/line_spinner"
+                                android:fontFamily="@font/roboto"
+                                android:gravity="center"
+                                android:imeOptions="actionNext"
+                                android:inputType="number"
+                                android:maxLength="1"
+                                android:text=""
+                                android:textColor="@color/purple"
+                                android:textSize="@dimen/font_size14" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/threeTextInputLayout"
+                            android:layout_width="@dimen/size_60dp"
+                            android:layout_height="@dimen/size_60dp"
+                            android:layout_marginRight="@dimen/size_15dp"
+                            android:background="@drawable/ed_rounded"
+                            android:gravity="center"
+                            android:padding="@dimen/size_1dp">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/threeEditText"
+                                android:layout_width="@dimen/size_35dp"
+                                android:layout_height="@dimen/size_35dp"
+                                android:layout_marginBottom="@dimen/size_20dp"
+                                android:background="@drawable/line_spinner"
+                                android:fontFamily="@font/roboto"
+                                android:gravity="center"
+                                android:imeOptions="actionNext"
+                                android:inputType="number"
+                                android:maxLength="1"
+                                android:text=""
+                                android:textColor="@color/purple"
+                                android:textSize="@dimen/font_size14"
+                                android:textStyle="bold" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/fourTextInputLayout"
+                            android:layout_width="@dimen/size_60dp"
+                            android:layout_height="@dimen/size_60dp"
+                            android:background="@drawable/ed_rounded"
+                            android:gravity="center"
+                            android:padding="@dimen/size_1dp">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/fourEditText"
+                                android:layout_width="@dimen/size_35dp"
+                                android:layout_height="@dimen/size_35dp"
+                                android:layout_marginBottom="@dimen/size_20dp"
+                                android:background="@drawable/line_spinner"
+                                android:fontFamily="@font/roboto"
+                                android:gravity="center"
+                                android:imeOptions="actionDone"
+                                android:inputType="number"
+                                android:maxLength="1"
+                                android:text=""
+                                android:textColor="@color/purple"
+                                android:textSize="@dimen/font_size14" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/verifyLinearLayout"
+                        android:layout_width="230dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/size_50dp"
+                        android:layout_marginBottom="@dimen/size_30dp"
+                        android:background="@drawable/greyroundbutton"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/otpLabelTextView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/roboto"
+                            android:gravity="center"
+                            android:padding="@dimen/size_10dp"
+                            android:text="Enter OTP Code"
+                            android:textAllCaps="true"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/font_size14"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/signupLinearLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="@dimen/size_5dp">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/roboto_light"
+                    android:gravity="center"
+                    android:paddingLeft="@dimen/size_2dp"
+                    android:paddingTop="@dimen/size_10dp"
+                    android:paddingBottom="@dimen/size_10dp"
+                    android:text="Didn't get code ? "
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/white"
+                    android:textSize="@dimen/font_size13" />
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/signupTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="@dimen/size_5dp"
+                    android:fontFamily="@font/roboto"
+                    android:gravity="center"
+                    android:paddingTop="@dimen/size_10dp"
+                    android:paddingBottom="@dimen/size_10dp"
+                    android:text="Resend"
+                    android:textColor="@color/purple"
+                    android:textColorHint="@color/white"
+                    android:textSize="@dimen/font_size13"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</layout>

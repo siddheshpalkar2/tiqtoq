@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/listview_background_shape">
+    <stroke
+        android:width="0dp"
+        android:color="@color/box_gray" />
+
+    <!--    <padding
+            android:bottom="0dp"
+            android:left="2dp"
+            android:right="2dp"
+            android:top="0dp" />-->
+
+    <corners
+        android:bottomLeftRadius="@dimen/size_0dp"
+        android:bottomRightRadius="@dimen/size_6dp"
+        android:topLeftRadius="@dimen/size_0dp"
+        android:topRightRadius="@dimen/size_6dp" />
+
+    <solid android:color="@color/black_p50" />
+
+</shape>

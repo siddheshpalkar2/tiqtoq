@@ -1,0 +1,247 @@
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <FrameLayout
+                android:id="@+id/container"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+            <com.app.tiqtoq.views.Custom_ViewPager
+                android:id="@+id/viewpager"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone"
+                app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+
+            <ImageView
+                android:id="@+id/center_shadow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/tabsLinearLayout"
+                android:layout_centerHorizontal="true"
+                android:src="@drawable/circle_black_trans" />
+
+            <RelativeLayout
+                android:id="@+id/tabsLinearLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.4"
+                        android:orientation="horizontal" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.4" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/bottom_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="-2dp"
+                    android:layout_marginBottom="-14dp"
+                    android:background="@drawable/bgbalcktrans"
+                    android:orientation="horizontal"
+                    android:paddingBottom="@dimen/size_10dp"
+                    android:weightSum="5">
+
+                    <LinearLayout
+                        android:id="@+id/layoutHome"
+                        android:layout_width="@dimen/size_0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:padding="12dp"
+                        android:gravity="bottom|center">
+
+                        <TextView
+                            android:id="@+id/home_menu"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Home"
+                            android:fontFamily="@font/roboto"
+                            android:textSize="@dimen/font_size10"
+                            android:textColor="@color/white"
+                            android:drawableTop="@drawable/ic_home_24px" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="@dimen/size_0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:padding="@dimen/size_12dp"
+                        android:gravity="bottom|center">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Explore"
+                            android:fontFamily="@font/roboto"
+                            android:textSize="@dimen/font_size10"
+                            android:textColor="@color/white"
+                            android:drawableTop="@drawable/ic_search_24px" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="@dimen/size_0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="center">
+
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:layout_width="@dimen/size_0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:padding="@dimen/size_12dp"
+                        android:gravity="bottom|center">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Notification"
+                            android:fontFamily="@font/roboto"
+                            android:textSize="@dimen/font_size10"
+                            android:textColor="@color/white"
+                            android:drawableTop="@drawable/ic_notifications_24px" />
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:padding="@dimen/size_12dp"
+                        android:id="@+id/layoutProfile"
+                        android:layout_width="@dimen/size_0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom|center">
+
+                        <TextView
+                            android:id="@+id/profile_menu"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Profile"
+                            android:fontFamily="@font/roboto"
+                            android:textSize="@dimen/font_size10"
+                            android:textColor="@color/white"
+                            android:drawableTop="@drawable/ic_user_24px" />
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true">
+
+                    <!--     <ImageView
+                             android:layout_width="@dimen/size_80dp"
+                             android:layout_height="@dimen/size_40dp"
+                             android:background="@drawable/circle_black_trans"/>-->
+
+
+                    <LinearLayout
+                        android:visibility="gone"
+                        android:id="@+id/focus_layout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:layout_centerHorizontal="true"
+                        android:layout_centerVertical="true"
+                        android:background="@drawable/circle_white_trans"
+                        android:layout_marginTop="18dp"
+                        android:padding="@dimen/size_10dp">
+
+                            <ImageView
+                                android:layout_width="@dimen/size_35dp"
+                                android:layout_height="@dimen/size_35dp"
+                                android:layout_centerInParent="true"
+                                android:layout_centerHorizontal="true"
+                                android:layout_centerVertical="true"
+                                android:background="@drawable/circle_white"
+                                android:padding="@dimen/size_10dp"
+                                app:srcCompat="@drawable/ic_center_focus" />
+
+                    </LinearLayout>
+
+                </RelativeLayout>
+
+            </RelativeLayout>
+
+            <com.app.tiqtoq.views.SemiCircularRadialMenu
+                android:id="@+id/gooey_menu"
+                android:layout_width="170dp"
+                android:layout_height="170dp"
+                 android:visibility="gone"
+                android:layout_centerInParent="true"
+                android:layout_above="@+id/tabsLinearLayout"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true" />
+            <ImageView
+                android:layout_marginBottom="34dp"
+                android:layout_width="48dp"
+                android:visibility="gone"
+                android:layout_height="48dp"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/circle_black_trans" />
+
+            <LinearLayout
+                android:layout_alignTop="@+id/center_shadow"
+                android:id="@+id/menu_conainer"
+                android:layout_width="57dp"
+                android:layout_height="57dp"
+                android:layout_margin="4dp"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/grey_circle"
+                android:gravity="center">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="10dp"
+                    android:background="@drawable/circle_white"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:scaleType="center"
+                        android:src="@drawable/ic_center_focus" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </RelativeLayout>
+
+        <include layout="@layout/activity_welcome"
+            android:visibility="gone"/>
+
+    </RelativeLayout>
+</layout>

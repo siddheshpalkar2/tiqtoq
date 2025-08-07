@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <array name="drawable_array">
+
+        <item>@drawable/popular</item>
+        <item>@drawable/edit</item>
+        <item>@drawable/ic_like_fill</item>
+    </array>
+</resources>

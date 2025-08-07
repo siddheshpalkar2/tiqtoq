@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:src="@drawable/mainbg" />
+
+        <androidx.media3.ui.PlayerView
+            android:id="@+id/playerview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/black"
+            android:padding="0dp"
+            android:visibility="visible"
+            app:resize_mode="zoom"
+            app:show_timeout="1000"
+            app:use_controller="false"
+            app:shutter_background_color="@color/black" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/blackThemeTrans"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/size_10dp"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="@dimen/size_20dp">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/logoImageView"
+                    android:layout_width="75dp"
+                    android:layout_height="@dimen/size_25dp"
+                    android:layout_marginLeft="@dimen/size_5dp"
+                    app:srcCompat="@drawable/ic_tiqtoqwhite" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center|right"
+                    android:orientation="horizontal" />
+
+                <LinearLayout
+                    android:id="@+id/skip_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="@dimen/size_5dp"
+                    android:gravity="center|right"
+                    android:orientation="horizontal">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto"
+                        android:gravity="center|left"
+                        android:text="Skip   "
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="@dimen/size_20dp"
+                        android:layout_height="@dimen/size_20dp"
+                        android:background="@drawable/circle_white"
+                        app:srcCompat="@drawable/ic_chevron_right" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center|right"
+                    android:orientation="vertical"
+                    android:padding="@dimen/size_20dp">
+
+                    <!--       <com.google.android.material.textfield.TextInputLayout
+                               android:layout_width="match_parent"
+                               android:layout_height="wrap_content"
+                               android:hint="Username"
+                               android:textColorHint="@color/white">
+       -->
+                    <androidx.appcompat.widget.AppCompatEditText
+                        android:id="@+id/usernameEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/line_spinner"
+                        android:drawableStart="@drawable/ic_user_24px"
+                        android:drawableLeft="@drawable/ic_user_24px"
+                        android:drawablePadding="@dimen/size_10dp"
+                        android:drawableTint="@color/white"
+                        android:fontFamily="@font/roboto"
+                        android:hint="Mobile number"
+                        android:inputType="text"
+                        android:maxLength="70"
+                        android:text="8699144014"
+                        android:paddingLeft="@dimen/size_1dp"
+                        android:paddingBottom="@dimen/size_5dp"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/white"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="italic" />
+
+                    <!--  </com.google.android.material.textfield.TextInputLayout>-->
+
+
+                    <!--            <com.google.android.material.textfield.TextInputLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="@dimen/size_10dp"
+                                    android:hint="Password"
+                                    android:textColorHint="@color/white"
+                                    app:passwordToggleEnabled="true"
+                                    app:passwordToggleTint="@color/white">
+            -->
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/size_50dp">
+
+                        <androidx.appcompat.widget.AppCompatEditText
+                            android:id="@+id/passwordEditText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/line_spinner"
+                            android:drawableStart="@drawable/ic_lock_small24px"
+                            android:drawableLeft="@drawable/ic_lock_small24px"
+                            android:drawablePadding="@dimen/size_10dp"
+                            android:fontFamily="@font/roboto"
+                            android:hint="Password"
+                            android:text="qwerty"
+                            android:inputType="textPassword"
+                            android:paddingLeft="@dimen/size_1dp"
+                            android:paddingBottom="@dimen/size_5dp"
+                            android:textColor="@color/white"
+                            android:textColorHint="@color/white"
+                            android:textSize="@dimen/font_size14"
+                            android:textStyle="italic" />
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/passwordHideShowImageView"
+                            android:layout_width="@dimen/size_20dp"
+                            android:layout_height="@dimen/size_20dp"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:src="@drawable/ic_visibility_24px"
+                            app:tint="@color/white" />
+
+                    </RelativeLayout>
+
+
+                    <!-- passwordshow  </com.google.android.material.textfield.TextInputLayout>
+   -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/size_5dp"
+                        android:gravity="center|right">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/forgetPasswordTextView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/roboto_light"
+                            android:gravity="center"
+                            android:paddingTop="@dimen/size_5dp"
+                            android:paddingBottom="@dimen/size_6dp"
+                            android:text="Forgot password ? "
+                            android:textColor="@color/white"
+                            android:textColorHint="@color/colorPrimary"
+                            android:textSize="@dimen/font_size11"
+                            android:textStyle="italic" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/loginLinearLayout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/size_18dp"
+                        android:gravity="center|right"
+                        android:orientation="horizontal">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginRight="10dp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:gravity="center"
+                            android:padding="@dimen/size_6dp"
+                            android:text="Sign In"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/font_size16"
+                            android:textStyle="bold" />
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="@dimen/size_20dp"
+                            android:layout_height="@dimen/size_20dp"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:src="@drawable/signinbtnimg" />
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/signupLinearLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="@dimen/size_5dp">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/roboto_light"
+                    android:gravity="center"
+                    android:paddingLeft="@dimen/size_2dp"
+                    android:paddingTop="@dimen/size_10dp"
+                    android:paddingBottom="@dimen/size_10dp"
+                    android:text="Don't have one ? "
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/white"
+                    android:textSize="@dimen/font_size13" />
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/signupTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="@dimen/size_5dp"
+                    android:fontFamily="@font/roboto_medium"
+                    android:gravity="center"
+                    android:letterSpacing="0.05"
+                    android:paddingTop="@dimen/size_10dp"
+                    android:paddingBottom="@dimen/size_10dp"
+                    android:text="Sign up"
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/white"
+                    android:textSize="@dimen/font_size13"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+    </RelativeLayout>
+</layout>

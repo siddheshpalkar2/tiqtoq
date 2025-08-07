@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+<ScrollView
+    android:fillViewport="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:paddingBottom="@dimen/size_30dp"
+        android:background="@color/black"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scaleType="fitXY"
+                app:srcCompat="@drawable/ic_ellipse_long" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/app_bar"
+            android:layout_alignParentTop="true"
+            android:padding="@dimen/size_24dp"
+            android:gravity="fill_horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/back_img"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_backbtn"/>
+
+            <TextView
+                android:fontFamily="@font/roboto_medium"
+                android:textColor="@color/white"
+                android:textSize="@dimen/font_size16"
+                android:layout_centerHorizontal="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Edit Profile"/>
+
+
+            <TextView
+                android:id="@+id/save_text"
+                android:fontFamily="@font/roboto_medium"
+                android:textColor="@color/white"
+                android:textSize="@dimen/font_size16"
+                android:layout_alignParentRight="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Save"/>
+        </RelativeLayout>
+
+        <LinearLayout
+            android:id="@+id/profile_image_container"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@+id/app_bar"
+            android:orientation="vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:layout_below="@+id/app_bar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+        <com.mikhaellopez.circularimageview.CircularImageView
+            android:id="@+id/profile_image"
+
+            android:layout_width="@dimen/size_100dp"
+            android:layout_height="@dimen/size_100dp"
+            app:civ_border_color_direction="top_to_bottom"
+            app:civ_border_color_start="#fff"
+            app:civ_border_color_end="#fff"
+            app:civ_border_width="@dimen/size_2dp"
+            android:background="@drawable/circle_color"
+            app:srcCompat="@drawable/circleprofile" />
+
+            <LinearLayout android:layout_width="wrap_content"
+                android:layout_marginLeft="65dp"
+                android:layout_marginTop="60dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:background="@drawable/ic_border_circle">
+            <ImageView
+                android:id="@+id/camera"
+                android:layout_width="@dimen/size_25dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="3dp"
+                android:layout_marginRight="2dp"
+                android:layout_height="@dimen/size_25dp"
+                android:scaleType="center"
+                app:srcCompat="@drawable/icn_camera" />
+            </LinearLayout>
+            </RelativeLayout>
+        <TextView
+            android:fontFamily="@font/roboto"
+            android:textColor="@color/white"
+            android:textSize="@dimen/font_size16"
+            android:layout_alignParentRight="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Change Photo"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:padding="@dimen/size_20dp"
+            android:layout_below="@+id/profile_image_container"
+           android:layout_marginTop="@dimen/size_40dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:textSize="@dimen/font_size12"
+                android:textColor="@color/white"
+                android:fontFamily="@font/roboto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Profile Name"/>
+            <EditText
+                android:id="@+id/profile_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:layout_marginTop="@dimen/size_10dp"
+                android:textSize="@dimen/font_size12"
+                android:textColor="@color/white"
+                android:fontFamily="@font/roboto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TiqToq ID"/>
+            <EditText
+                android:id="@+id/tiqtoq_id"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:layout_marginTop="@dimen/size_10dp"
+                android:textSize="@dimen/font_size12"
+                android:textColor="@color/white"
+                android:fontFamily="@font/roboto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Date Of Birth"/>
+            <EditText
+                android:id="@+id/date_birth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:layout_marginTop="@dimen/size_10dp"
+                android:textSize="@dimen/font_size12"
+                android:textColor="@color/white"
+                android:fontFamily="@font/roboto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gender"/>
+
+            <RadioGroup
+                android:layout_marginBottom="@dimen/size_10dp"
+                android:orientation="horizontal"
+                android:gravity="fill_horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <RadioButton
+                    android:id="@+id/radio_male"
+                    android:layout_marginRight="@dimen/size_30dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Male"/>
+
+                <RadioButton
+                    android:id="@+id/radio_female"
+                    android:layout_marginRight="@dimen/size_30dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Female"/>
+
+                <RadioButton
+                    android:id="@+id/radio_other"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Others"/>
+
+            </RadioGroup>
+
+            <View android:layout_width="match_parent"
+                android:layout_marginVertical="@dimen/size_10dp"
+                android:layout_height="@dimen/size_1dp"
+                android:background="#272727"/>
+
+            <TextView
+                android:layout_marginTop="@dimen/size_10dp"
+                android:textSize="@dimen/font_size12"
+                android:textColor="@color/white"
+                android:fontFamily="@font/roboto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="State"/>
+
+            <androidx.appcompat.widget.AppCompatSpinner
+                android:id="@+id/state"
+                android:layout_marginTop="@dimen/size_12dp"
+                android:layout_marginBottom="@dimen/size_10dp"
+                android:layout_width="240dp"
+                android:tooltipText="Select State"
+                android:layout_height="wrap_content"/>
+
+            <View android:layout_width="match_parent"
+                android:layout_marginVertical="@dimen/size_10dp"
+                android:layout_height="@dimen/size_1dp"
+                android:background="#272727"/>
+
+            <TextView
+                android:layout_marginTop="@dimen/size_10dp"
+                android:textSize="@dimen/font_size12"
+                android:textColor="@color/white"
+                android:fontFamily="@font/roboto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BIO"/>
+            <EditText
+                android:id="@+id/bio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+    </RelativeLayout>
+</ScrollView>
+</layout>
